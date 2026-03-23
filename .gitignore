@@ -1,0 +1,6 @@
+venv/
+models/Stable-diffusion/*.ckpt
+models/Stable-diffusion/*.safetensors
+models/Lora/*.safetensors
+models/VAE/*.pt
+outputs/
